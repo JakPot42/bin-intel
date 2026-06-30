@@ -1,0 +1,28 @@
+[package]
+name = "bin-intel"
+version = "0.1.0"
+edition = "2024"
+description = "Binary File Intelligence Extractor — static analysis triage for ELF/PE/Mach-O (STATIC ANALYSIS ONLY; never executes the binary)"
+
+[lib]
+name = "bin_intel"
+path = "src/lib.rs"
+
+[[bin]]
+name = "bin-intel"
+path = "src/main.rs"
+
+[dependencies]
+goblin = "0.9"
+clap = { version = "4", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+colored = "2"
+thiserror = "1"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"
