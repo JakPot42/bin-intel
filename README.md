@@ -230,4 +230,4 @@ The specific API list and entropy thresholds are heuristics that will need tunin
 
 ---
 
-*Fourth Rust project in the portfolio. P54: STIG Compliance Checker. P55: TLE Orbital Propagator. P56: PCAP Network Anomaly Detector.*
+*One of several Rust projects in the portfolio, alongside the STIG Compliance Checker, the TLE Orbital Propagator, and the PCAP Network Anomaly Detector.*
